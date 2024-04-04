@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>metronome</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <header class="top">
+      <h1>metronome</h1>
+      <p class="sub">slide the tempo, hit play.</p>
+    </header>
+
+    <section class="panel">
+      <div class="bpm-display">
+        <span id="bpmValue">100</span>
+        <span class="unit">bpm</span>
+      </div>
+
+      <input id="bpmSlider" type="range" min="30" max="240" value="100" />
+
+      <div class="play-row">
+        <button id="playBtn" class="play" type="button">play</button>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
