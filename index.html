@@ -10,7 +10,7 @@
   <main>
     <header class="top">
       <h1>metronome</h1>
-      <p class="sub">slide the tempo, hit play.</p>
+      <p class="sub">pick a meter, hit play.</p>
     </header>
 
     <section class="panel">
@@ -21,10 +21,27 @@
 
       <input id="bpmSlider" type="range" min="30" max="240" value="100" />
 
+      <div class="meter-row">
+        <label for="meter">time signature</label>
+        <select id="meter">
+          <option value="2/4">2/4</option>
+          <option value="3/4">3/4</option>
+          <option value="4/4" selected>4/4</option>
+          <option value="6/8">6/8</option>
+          <option value="7/8">7/8</option>
+        </select>
+      </div>
+
+      <div id="beats" class="beats" aria-label="beat indicator"></div>
+
       <div class="play-row">
         <button id="playBtn" class="play" type="button">play</button>
       </div>
     </section>
+
+    <footer class="foot">
+      <p>downbeat is louder and a higher pitch.</p>
+    </footer>
   </main>
   <script src="app.js"></script>
 </body>
