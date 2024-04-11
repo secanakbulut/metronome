@@ -10,13 +10,16 @@
   <main>
     <header class="top">
       <h1>metronome</h1>
-      <p class="sub">pick a meter, hit play.</p>
+      <p class="sub">tap, set a meter, hit play.</p>
     </header>
 
     <section class="panel">
-      <div class="bpm-display">
-        <span id="bpmValue">100</span>
-        <span class="unit">bpm</span>
+      <div class="bpm-row">
+        <div class="bpm-display">
+          <span id="bpmValue">100</span>
+          <span class="unit">bpm</span>
+        </div>
+        <button id="tapBtn" class="tap" type="button">tap tempo</button>
       </div>
 
       <input id="bpmSlider" type="range" min="30" max="240" value="100" />
@@ -40,7 +43,7 @@
     </section>
 
     <footer class="foot">
-      <p>downbeat is louder and a higher pitch.</p>
+      <p>downbeat is louder and a higher pitch. tap four or more times for a tempo.</p>
     </footer>
   </main>
   <script src="app.js"></script>

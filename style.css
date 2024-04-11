@@ -48,15 +48,22 @@ main {
   padding: 22px 22px 26px;
 }
 
+.bpm-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
 .bpm-display {
   display: flex;
   align-items: baseline;
   gap: 8px;
-  margin-bottom: 14px;
 }
 
 #bpmValue {
-  font-size: 52px;
+  font-size: 56px;
   font-variant-numeric: tabular-nums;
   font-weight: 600;
   letter-spacing: -1px;
@@ -66,6 +73,18 @@ main {
   color: var(--mute);
   font-size: 16px;
 }
+
+.tap {
+  background: var(--btn);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  padding: 10px 16px;
+  border-radius: 8px;
+  font: inherit;
+  cursor: pointer;
+}
+.tap:hover { border-color: var(--accent); }
+.tap:active { transform: translateY(1px); }
 
 #bpmSlider {
   width: 100%;
