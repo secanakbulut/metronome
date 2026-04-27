@@ -1,5 +1,7 @@
 # metronome
 
+![](docs/screenshot.png)
+
 A browser metronome. Slider for bpm, picker for time signature, tap a button to set tempo. The downbeat is louder and a bit higher in pitch so you can hear where the bar starts.
 
 I built it because every online metronome I tried was either covered in ads or stuttered when the tab was backgrounded. Web Audio scheduling fixes the stutter, and I had no ads to add.
